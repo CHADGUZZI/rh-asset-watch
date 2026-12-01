@@ -788,7 +788,7 @@
    "address": "0x329fcACEb9AD6F9580DD5F643fed0646900D043c",
    "chainId": 4663,
    "isin": "US5398301094",
-   "multiplier": "1.000021050802889793",
+   "multiplier": "1.004018449123544518",
    "name": "Lockheed",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -820,7 +820,7 @@
    "address": "0x2fdaa4604F10F4AE7f66fa48A174bCd25b1ece20",
    "chainId": 4663,
    "isin": "US5801351017",
-   "multiplier": "1.000000000000000000",
+   "multiplier": "1.004781541753936049",
    "name": "McDonald's",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -1236,7 +1236,7 @@
    "address": "0x92FD66527192E3e61d4DDd13322Aa222DE86F9B5",
    "chainId": 4663,
    "isin": "US46436E7186",
-   "multiplier": "1.009470411670283410",
+   "multiplier": "1.011721228733664937",
    "name": "iShares 0-3 Month Treasury Bond",
    "status": "ASSET_STATUS_ACTIVE"
   },
