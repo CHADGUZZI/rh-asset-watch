@@ -796,7 +796,7 @@
    "address": "0x57b0030166DB0C31690d1A5aA167e2e26e2C29a4",
    "chainId": 4663,
    "isin": "US5128073062",
-   "multiplier": "1.000732562938505984",
+   "multiplier": "1.001841362801426011",
    "name": "Lam Research Corp",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -972,7 +972,7 @@
    "address": "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC",
    "chainId": 4663,
    "isin": "US67066G1040",
-   "multiplier": "1.000775159164630595",
+   "multiplier": "1.001881931119260730",
    "name": "NVIDIA",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -1252,7 +1252,7 @@
    "address": "0xBE274710Bf3d9567e1B290eF6a5F9f90ca016FD8",
    "chainId": 4663,
    "isin": "US4642874576",
-   "multiplier": "1.004203015647541769",
+   "multiplier": "1.006355277830123554",
    "name": "iShares 1-3 Year Treasury Bond ETF",
    "status": "ASSET_STATUS_ACTIVE"
   },
