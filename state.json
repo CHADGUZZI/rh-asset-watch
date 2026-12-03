@@ -1132,7 +1132,7 @@
    "address": "0x0f17206447090e464C277571124dD2688E48AEA9",
    "chainId": 4663,
    "isin": "US7475251036",
-   "multiplier": "1.001228122794792830",
+   "multiplier": "1.005087475701900574",
    "name": "Qualcomm",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -1628,7 +1628,7 @@
    "address": "0x44c4F142009036cF477eD2d09932051843137CF1",
    "chainId": 4663,
    "isin": "US98980L1017",
-   "multiplier": "1.000000000000000000",
+   "multiplier": "1.001919240671644579",
    "name": "Zoom",
    "status": "ASSET_STATUS_ACTIVE"
   },
