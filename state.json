@@ -1116,7 +1116,7 @@
    "address": "0xa45aBDc77918F7B9199b022eEe400C0BC5712BD2",
    "chainId": 4663,
    "isin": "US70450Y1038",
-   "multiplier": "1.000000000000000000",
+   "multiplier": "1.001676555540305464",
    "name": "PayPal",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -1572,7 +1572,7 @@
    "address": "0xF52597345A8Edf418bc4071b4a35112472277D3e",
    "chainId": 4663,
    "isin": "US9581021055",
-   "multiplier": "1.000217565250523909",
+   "multiplier": "1.000579149844377316",
    "name": "Western Digital",
    "status": "ASSET_STATUS_ACTIVE"
   },
