@@ -596,7 +596,7 @@
    "address": "0x2e0847E8910a9732eB3fb1bb4b70a580ADAD4FE3",
    "chainId": 4663,
    "isin": "US02079K3059",
-   "multiplier": "1.000193924414112587",
+   "multiplier": "1.000728137618901666",
    "name": "Alphabet Class A",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -1484,7 +1484,7 @@
    "address": "0xcF364ea52787e289De6F32077834056E3E70D6A8",
    "chainId": 4663,
    "isin": "US91324P1021",
-   "multiplier": "1.004241501039702113",
+   "multiplier": "1.008729142595102507",
    "name": "UnitedHealth",
    "status": "ASSET_STATUS_ACTIVE"
   },
