@@ -92,7 +92,7 @@
    "address": "0xDd356AA38F40A7b7076755aC854B6FBb1F0D305B",
    "chainId": 4663,
    "isin": "US0316521006",
-   "multiplier": "1.000866850964062008",
+   "multiplier": "1.002722806213960381",
    "name": "Amkor Technology",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -620,7 +620,7 @@
    "address": "0x59dd09d4900C2E4B5F75b7c0d4E6796fcc234Cb1",
    "chainId": 4663,
    "isin": "US42824C1099",
-   "multiplier": "1.001716957939304938",
+   "multiplier": "1.004219704969232947",
    "name": "HP Enterprise",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -748,7 +748,7 @@
    "address": "0x12e3c047bf9AeCAF9dDC98c05C31BFD1dd043993",
    "chainId": 4663,
    "isin": "US5002551043",
-   "multiplier": "1.004610068732316661",
+   "multiplier": "1.008179052612810442",
    "name": "Kohls Corporation",
    "status": "ASSET_STATUS_ACTIVE"
   },
