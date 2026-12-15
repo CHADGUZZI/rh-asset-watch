@@ -448,6 +448,14 @@
    "name": "Trump Media & Technology Group",
    "status": "ASSET_STATUS_ACTIVE"
   },
+  "DKNG": {
+   "address": "0x0ef754390Ff70Ee1F2326B3be86f3E51BD0e425c",
+   "chainId": 4663,
+   "isin": "US26142V1052",
+   "multiplier": "1.000000000000000000",
+   "name": "DraftKings",
+   "status": "ASSET_STATUS_ACTIVE"
+  },
   "DOCN": {
    "address": "0xc02f12B9fe9E707079EC0d546f3050d3F6C1F8bD",
    "chainId": 4663,
@@ -460,7 +468,7 @@
    "address": "0x999129F011665F03516186BbF1a61476BC531323",
    "chainId": 4663,
    "isin": "US25754A2015",
-   "multiplier": "1.000000000000000000",
+   "multiplier": "1.003677949694929911",
    "name": "Domino's Pizza",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -622,6 +630,14 @@
    "isin": "US02079K3059",
    "multiplier": "1.000728137618901666",
    "name": "Alphabet Class A",
+   "status": "ASSET_STATUS_ACTIVE"
+  },
+  "HAS": {
+   "address": "0x4CB1967BF60DEeb4BE4D3274dC319958EFF2f0AA",
+   "chainId": 4663,
+   "isin": "US4180561072",
+   "multiplier": "1.000000000000000000",
+   "name": "Hasbro",
    "status": "ASSET_STATUS_ACTIVE"
   },
   "HII": {
@@ -1400,6 +1416,14 @@
    "name": "SoFi Technologies",
    "status": "ASSET_STATUS_ACTIVE"
   },
+  "SONY": {
+   "address": "0x8B8dAa9d27741528F567221eD724aBB963D9aB26",
+   "chainId": 4663,
+   "isin": "US8356993076",
+   "multiplier": "1.000000000000000000",
+   "name": "Sony",
+   "status": "ASSET_STATUS_ACTIVE"
+  },
   "SOUN": {
    "address": "0x6E3Dfd9f7e1649BaA14D25cac18C94d62dB10A54",
    "chainId": 4663,
@@ -1430,6 +1454,14 @@
    "isin": "US46138E3392",
    "multiplier": "1.002024883742416310",
    "name": "Invesco S&P 500 Momentum ETF",
+   "status": "ASSET_STATUS_ACTIVE"
+  },
+  "SPOT": {
+   "address": "0x94e1c8e6009F4E4717388c02Bed4C08f1Fce7407",
+   "chainId": 4663,
+   "isin": "LU1778762911",
+   "multiplier": "1.000000000000000000",
+   "name": "Spotify",
    "status": "ASSET_STATUS_ACTIVE"
   },
   "SPY": {
