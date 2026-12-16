@@ -436,7 +436,7 @@
    "address": "0x501B1B3B79750313AD2C4CcCD08586c4C17d7283",
    "chainId": 4663,
    "isin": "US2546871060",
-   "multiplier": "1.000000000000000000",
+   "multiplier": "1.005224962776826745",
    "name": "Disney",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -484,7 +484,7 @@
    "address": "0x1c690498150252222C275A5CEd69d3A6b1f52D5E",
    "chainId": 4663,
    "isin": "US46434G7723",
-   "multiplier": "1.000000000000000000",
+   "multiplier": "1.016244912832666385",
    "name": "iShares MSCI Taiwan Capped ETF",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -492,7 +492,7 @@
    "address": "0x7f0aBeF0C07280F82c6a08ead09dEd6BAE2C13Fc",
    "chainId": 4663,
    "isin": "US4642867729",
-   "multiplier": "1.000000000000000000",
+   "multiplier": "1.023260245662918143",
    "name": "iShares MSCI South Korea fund",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -1436,7 +1436,7 @@
    "address": "0x75742c18BC1f1C5c5f448f4C9D9C6F66dafAAa38",
    "chainId": 4663,
    "isin": "US4642875235",
-   "multiplier": "3.001352514631277880",
+   "multiplier": "3.004572590126348759",
    "name": "iShares Semiconductor ETF",
    "status": "ASSET_STATUS_ACTIVE"
   },
