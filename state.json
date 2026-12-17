@@ -364,7 +364,7 @@
    "address": "0xd95B44124e475743a7589e68F3D74008A5536D44",
    "chainId": 4663,
    "isin": "US79466L3024",
-   "multiplier": "1.001148322800714293",
+   "multiplier": "1.003099445166393019",
    "name": "Salesforce",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -492,7 +492,7 @@
    "address": "0x7f0aBeF0C07280F82c6a08ead09dEd6BAE2C13Fc",
    "chainId": 4663,
    "isin": "US4642867729",
-   "multiplier": "1.023260245662918143",
+   "multiplier": "1.077152388608897632",
    "name": "iShares MSCI South Korea fund",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -1164,7 +1164,7 @@
    "address": "0x4189F0c66EBBB0bfeF1C31f763131361EF32f77C",
    "chainId": 4663,
    "isin": "US71424F1057",
-   "multiplier": "1.004477942292229526",
+   "multiplier": "1.008420651809942893",
    "name": "Permian Resources",
    "status": "ASSET_STATUS_ACTIVE"
   },
