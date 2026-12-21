@@ -172,7 +172,7 @@
    "address": "0x156E175DD063a8cE274C50654eF40e0032b3fbcF",
    "chainId": 4663,
    "isin": "US11135F1012",
-   "multiplier": "1.001257318662278132",
+   "multiplier": "1.002542290990319798",
    "name": "Broadcom",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -572,7 +572,7 @@
    "address": "0xBDFa7A06458Aa26b8E736E0fC87aD37C3BB8Ac2e",
    "chainId": 4663,
    "isin": "US92189F1066",
-   "multiplier": "1.000000000000000000",
+   "multiplier": "1.007214261178580053",
    "name": "VanEck Gold Miners ETF",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -1324,7 +1324,7 @@
    "address": "0xBE274710Bf3d9567e1B290eF6a5F9f90ca016FD8",
    "chainId": 4663,
    "isin": "US4642874576",
-   "multiplier": "1.006355277830123554",
+   "multiplier": "1.008641657536592130",
    "name": "iShares 1-3 Year Treasury Bond ETF",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -1452,7 +1452,7 @@
    "address": "0xAd622320e520de39e72d41EF07438C3Fd3354875",
    "chainId": 4663,
    "isin": "US46138E3392",
-   "multiplier": "1.002024883742416310",
+   "multiplier": "1.003468753146057383",
    "name": "Invesco S&P 500 Momentum ETF",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -1684,7 +1684,7 @@
    "address": "0x15Cd20759CE7F3285c29A319dE2D1A2e098c6f43",
    "chainId": 4663,
    "isin": "US81369Y8030",
-   "multiplier": "1.000804404520428861",
+   "multiplier": "1.001854826348033120",
    "name": "State Street Technology Select Sector SPDR ETF",
    "status": "ASSET_STATUS_ACTIVE"
   },
