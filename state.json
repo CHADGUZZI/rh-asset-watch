@@ -1204,7 +1204,7 @@
    "address": "0xD5f3879160bc7c32ebb4dC785F8a4F505888de68",
    "chainId": 4663,
    "isin": "US46090E1038",
-   "multiplier": "1.000700791241405425",
+   "multiplier": "1.001904344008846442",
    "name": "Invesco QQQ",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -1372,7 +1372,7 @@
    "address": "0x072f979c2CAc8e1391B0162a87Fee094bF8744a0",
    "chainId": 4663,
    "isin": "US92189F6768",
-   "multiplier": "1.000000000000000000",
+   "multiplier": "1.001859144466311006",
    "name": "VanEck Semiconductor ETF",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -1636,7 +1636,7 @@
    "address": "0x561e2a49212b7cCF47f2744Ccb83e200722fADBc",
    "chainId": 4663,
    "isin": "US92840M1027",
-   "multiplier": "1.001114738710796417",
+   "multiplier": "1.002190943546222774",
    "name": "Vistra",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -1644,7 +1644,7 @@
    "address": "0x0594134DF3f171a354D9C85eBD65b7A6148F6D09",
    "chainId": 4663,
    "isin": "US9229087690",
-   "multiplier": "1.001751012345030813",
+   "multiplier": "1.003911147596277886",
    "name": "Vanguard Morningstar Total Stock Market ETF",
    "status": "ASSET_STATUS_ACTIVE"
   },
