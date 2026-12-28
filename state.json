@@ -580,7 +580,7 @@
    "address": "0x63b814DDBd6BF339f25Fed8c36158a008D5B373e",
    "chainId": 4663,
    "isin": "US3696043013",
-   "multiplier": "1.001049053505552371",
+   "multiplier": "1.001952624019527146",
    "name": "General Electric",
    "status": "ASSET_STATUS_ACTIVE"
   },
@@ -956,7 +956,7 @@
    "address": "0xfF080c8ce2E5feadaCa0Da81314Ae59D232d4afD",
    "chainId": 4663,
    "isin": "US5951121038",
-   "multiplier": "1.000183456682946507",
+   "multiplier": "1.000320749750181020",
    "name": "Micron Technology",
    "status": "ASSET_STATUS_ACTIVE"
   },
